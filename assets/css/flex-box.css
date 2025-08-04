@@ -1,0 +1,22 @@
+.content-wrap{ 
+    box-sizing: border-box;   
+    display: flex;
+    flex-wrap: wrap;              /* Permite que los elementos se envuelvan */
+    gap:.2em;                    /* Espacio entre elementos */
+}
+.row{
+     box-sizing: border-box;   
+    display: flex;
+}
+.jc-center{
+    justify-content:center;
+}
+.jc-between{
+    justify-content: space-between;
+}
+.jc-around{
+    justify-content: space-around;
+}
+.ai-center{
+    align-items:center;
+}

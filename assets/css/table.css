@@ -1,0 +1,22 @@
+.content-table{
+    margin: 0 auto;
+    width: auto;
+}
+.table{
+
+    border-collapse: collapse;
+    
+}
+
+.table th, .table td {
+  border: 1px solid #737373;
+
+  padding: .5em;
+  border-spacing: 1;
+}
+
+.table caption{
+    padding: .5em;
+    background-color:#737373;
+    
+}

@@ -1,0 +1,17 @@
+
+.footer-links{
+
+    list-style-type: none;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+
+}
+
+.footer-links a{
+  text-decoration:none;
+  display:block;
+  padding: .5em;
+ color:tomato;
+
+}

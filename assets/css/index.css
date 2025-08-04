@@ -1,0 +1,212 @@
+
+@import url("flex-box.css");
+@import url("table.css");
+@import url("nav.css");
+
+:root{
+    --header-bg-color:#57534D;
+    --main-color-text:#fff;
+    --main-block-bg-color:#292524;
+}
+
+.body{
+    margin:0;
+    padding:0;
+    background-color: #eee;
+}
+.header{
+   
+    padding:0;
+    background-color: var(--header-bg-color);
+    height:5em;
+
+}
+.header .logo-text{
+
+    color:var(--main-color-text);
+    text-decoration:none;
+    font-size:1.85em;
+    font-family:"Trebuchet MS", Verdana, sans-serif;
+    font-weight:200;
+    
+}
+.header .menu{
+    background-color:transparent;
+    color:var(--main-color-text);
+    font-size:1.85em;
+    border:0;
+}
+
+.main-block{
+    display:flex;
+    flex-wrap: wrap;
+    row-gap:2em;
+    column-gap:2em;
+}
+.main-block .card{
+ 
+    width:14em;
+    height:12em;
+    background-color:tomato;
+    margin: 8em auto 18em;
+    border-radius: .6em;
+    color:#fff;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+
+}
+.black-contacts .ico{
+    font-size:1.5em;
+    
+}
+.main-block{
+ 
+}
+.content-block{
+    margin: 0 auto;
+}
+.block-title{
+    font-family: "Gill Sans", sans-serif;
+    font-weight: 200;
+    font-size:2.5em;
+    color:tomato;
+}
+.black-contacts{
+    background-image: url("../img/oficina-desarrollo-software.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.form-profile{
+   
+   position:absolute;
+
+    background-color:#fff;
+    width:38em;
+    height:25em;
+    border-radius: .8em;
+
+    margin-top:-10em;
+   
+}
+
+.content-img{     
+     margin-top:-5em;
+}
+
+.form-profile img{  
+     width: 10em;
+     height:10em;
+     border-radius:50%;
+}
+
+.form-profile-title{
+    text-align:center;
+    font-size:3em;
+}
+.form-profile-body{
+    padding:1.2em;
+}
+.form-profile-subtitle{
+     text-align:center;
+     font-size:2.15em;
+}
+.form-profile-paragraph{
+
+     text-align:justify;
+     font-size:1.15em;
+}
+
+.main-block-2{
+    padding:20em .5em 3em;
+    background-color: var(--main-block-bg-color);
+    color:#fff;
+}
+.main{
+    
+}
+
+.footer{
+    background-color: var(--header-bg-color);
+    margin:0;
+    padding: 0;
+
+    border:1px solid transparent;
+}
+
+.footer-content{
+    margin: 0 auto;
+}
+.footer-copy{
+    color: #fff;
+}
+
+.round-frame{
+    border-radius:50%;
+}
+
+.figure-proyects{
+
+}
+.figure-proyects img{
+    width:180px;
+    height: 150px;
+    border-radius:.5em;
+}
+
+.figure-proyects figcaption{
+   color:tomato;
+   font-size:.95em;
+   font-style:italic;
+
+}
+
+.legend-app h3{
+     color:tomato;
+}
+.legend-app p{
+     color:#fff;
+     margin: 0 auto;
+}
+
+.section-empresas{
+
+}
+.section-empresas h3{
+    color:#fff;
+}
+.section-empresas p{
+    margin:.2em 0;
+    color:#fff;
+}
+
+.col-50{
+    width:48%;
+}
+
+.article-title{
+    color:tomato;
+    border-bottom:1px solid tomato;
+}
+
+.degraded{
+
+    background: #292524;
+    background: linear-gradient(90deg,rgba(41, 37, 36, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(41, 37, 36, 1) 100%);
+}
+
+
+.rotation {
+  animation: rotateAnimation 8s linear infinite; /* Nombre de la animación, duración, tipo de animación y repetición */
+}
+
+@keyframes rotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
